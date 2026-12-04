@@ -1,13 +1,8 @@
 {
   "name": "qdai",
-  "description": "Guidance for installing and using the upcoming Quick Deploy CLI.",
+  "description": "Find verified official QuickDeploy CLI availability, installation, and usage guidance.",
   "version": "0.1.0",
   "category": "deployment",
-  "docs": "README.md",
-  "tags": [
-    "quickdeployai",
-    "deployment",
-    "cli",
-    "guide"
-  ]
+  "docs": "SKILL.md",
+  "tags": ["quickdeployai", "deployment", "cli", "guide"]
 }
