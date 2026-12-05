@@ -29,6 +29,7 @@ marketplace ARD endpoints
 | [quickdeploy-docs](skills/quickdeploy-docs/SKILL.md) | Query official QuickDeploy docs via llms.txt and markdown page variants. |
 | [quickdeploy-deployments](skills/quickdeploy-deployments/SKILL.md) | Manage tenant deployments through the Control-Plane API. |
 | [quickdeploy-admin](skills/quickdeploy-admin/SKILL.md) | Org/enterprise governance: policies, approvals, cost budgets. |
+| [qdai](skills/qdai/SKILL.md) | Verify whether official QuickDeploy CLI installation and usage guidance is available. |
 
 ## Authoring rules
 

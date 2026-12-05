@@ -17,6 +17,25 @@
   ],
   "agents": [
     {
+      "id": "qdai",
+      "skill": "skills/qdai/SKILL.md",
+      "summary": {
+        "agent_id": "qdai",
+        "name": "QuickDeploy CLI Guidance",
+        "description": "Verify official QuickDeploy CLI availability and locate published installation and usage guidance.",
+        "availability": "available",
+        "framework": "agent-skill",
+        "version": "0.1.0",
+        "publisher": "QuickDeployAI",
+        "repository_url": "https://github.com/QuickDeployAI/agent-skills/tree/main/skills/qdai",
+        "website_url": "https://docs.quickdeploy.ai",
+        "license": "MIT",
+        "is_official": true,
+        "is_paid": false,
+        "updated_at": "2026-12-04T00:00:00.000Z"
+      }
+    },
+    {
       "id": "quickdeploy-docs",
       "skill": "skills/quickdeploy-docs/SKILL.md",
       "summary": {
